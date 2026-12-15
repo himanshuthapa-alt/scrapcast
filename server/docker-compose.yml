@@ -1,0 +1,11 @@
+services:
+  caster:
+    build: .
+    container_name: rk3229-caster
+    network_mode: host        # needed so iPhones can discover it (mDNS) on the LAN
+    restart: unless-stopped
+    volumes:
+      - ./logs:/logs
+    environment:
+      BOX_IP: 192.168.1.188
+      TV_NAME: Underthinker TV

@@ -1,0 +1,3 @@
+@echo off
+echo Starting rk3229-caster setup (click Yes on the admin prompt)...
+powershell -NoProfile -Command "Start-Process powershell -Verb RunAs -ArgumentList '-NoExit -ExecutionPolicy Bypass -File \"%USERPROFILE%\projects\rk3229-caster\server\start-wsl.ps1\"'"
